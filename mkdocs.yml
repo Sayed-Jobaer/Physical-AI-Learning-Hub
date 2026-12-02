@@ -8,7 +8,7 @@ edit_uri: edit/main/
 docs_dir: book_src
 site_dir: site
 use_directory_urls: true
-strict: true
+strict: false
 
 theme:
   name: material
@@ -46,6 +46,7 @@ theme:
 plugins:
   - search
   - to-pdf:
+      enabled_if_env: ENABLE_PDF_EXPORT
       output_path: assets/downloads/Physical-AI-Learning-Hub.pdf
       cover_title: Physical AI
       cover_subtitle: A Practical and Mathematical Guide to Intelligent Autonomous Systems

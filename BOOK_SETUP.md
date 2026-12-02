@@ -22,10 +22,15 @@ Open the local URL printed by MkDocs, normally http://127.0.0.1:8000.
 
 ```bash
 python scripts/prepare_book.py
-mkdocs build --strict
+mkdocs build --strict                 # validate links/nav (PDF disabled)
+ENABLE_PDF_EXPORT=1 mkdocs build      # build site + PDF
 ```
 
-The website is written to `site/`. The `mkdocs-to-pdf` plugin is configured to generate `site/assets/downloads/Physical-AI-Learning-Hub.pdf`.
+The website is written to `site/`. The `mkdocs-to-pdf` plugin only runs when `ENABLE_PDF_EXPORT=1` is set, and generates `site/assets/downloads/Physical-AI-Learning-Hub.pdf`.
+
+Do not run the PDF build with `--strict`: WeasyPrint reports hundreds of warnings about Material theme CSS it does not support (`mask-*`, `@media screen and …`, `position: sticky`), and in strict mode `mkdocs-to-pdf` turns every one of them into a build failure even though the PDF is generated correctly.
+
+On Windows PowerShell use `$env:ENABLE_PDF_EXPORT=1; mkdocs build`. WeasyPrint also needs Pango installed (see the WeasyPrint docs for Windows/macOS).
 
 ## Enable GitHub Pages
 
