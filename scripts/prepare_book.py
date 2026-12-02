@@ -53,7 +53,7 @@ This is an evolving open-source textbook. **Module 01 is the initial learning mo
 
 The PDF edition is generated during the published textbook build.
 
-[Download the textbook PDF](assets/downloads/Physical-AI-Learning-Hub.pdf)
+[Download the textbook PDF](https://sayed-jobaer.github.io/Physical-AI-Learning-Hub/assets/downloads/Physical-AI-Learning-Hub.pdf)
 
 ## Community
 
