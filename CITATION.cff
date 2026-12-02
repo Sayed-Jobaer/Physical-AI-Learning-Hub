@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or adapt this educational repository, please cite the repository and the specific module or release you used."
+title: "Physical AI Learning Hub"
+type: software
+authors:
+  - name: "Physical AI Learning Hub contributors"
+version: "0.1.0"
+date-released: "2026-12-02"
+license: MIT
+repository-code: "https://github.com/Sayed-Jobaer/Physical-AI-Learning-Hub"
