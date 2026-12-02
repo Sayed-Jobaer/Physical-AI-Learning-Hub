@@ -43,7 +43,6 @@ theme:
   icon:
     repo: fontawesome/brands/github
 
-
 plugins:
   - search
   - to-pdf:
@@ -53,7 +52,6 @@ plugins:
       author: Physical-AI-Learning-Hub community
       toc_title: Table of Contents
       verbose: true
-
 
 markdown_extensions:
   - admonition
