@@ -1,0 +1,159 @@
+site_name: Physical AI
+site_description: An open-source textbook on Physical AI, 3D vision, embodied intelligence, and robotics.
+site_author: Physical-AI-Learning-Hub community
+site_url: https://sayed-jobaer.github.io/Physical-AI-Learning-Hub/
+repo_url: https://github.com/Sayed-Jobaer/Physical-AI-Learning-Hub
+repo_name: Sayed-Jobaer/Physical-AI-Learning-Hub
+edit_uri: edit/main/
+docs_dir: book_src
+site_dir: site
+use_directory_urls: true
+strict: true
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: default
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: blue grey
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  font:
+    text: Roboto
+    code: Roboto Mono
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.expand
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+  icon:
+    repo: fontawesome/brands/github
+
+plugins:
+  - search
+  - to-pdf:
+      output_path: assets/downloads/Physical-AI-Learning-Hub.pdf
+      cover_title: Physical AI
+      cover_subtitle: A Practical and Mathematical Guide to Intelligent Autonomous Systems
+      author: Physical-AI-Learning-Hub community
+      toc_title: Table of Contents
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+extra_css:
+  - stylesheets/academic.css
+extra:
+  generator: false
+copyright: An open-source educational project maintained by its contributors.
+
+nav:
+  - Home: index.md
+  - Learning Roadmap: ROADMAP.md
+  - Learning Method: docs/learning-method.md
+  - Glossary: docs/glossary.md
+  - Resources: docs/resources.md
+  - Foundations:
+      - 01 Physical Ai Fundamentals: 01_foundations/01_physical_ai_fundamentals/README.md
+      - Exercises: 01_foundations/01_physical_ai_fundamentals/exercises/README.md
+      - Implementation: 01_foundations/01_physical_ai_fundamentals/implementation/README.md
+      - Mathematics: 01_foundations/01_physical_ai_fundamentals/mathematics.md
+      - References: 01_foundations/01_physical_ai_fundamentals/references.md
+      - Theory: 01_foundations/01_physical_ai_fundamentals/theory.md
+  - Deep Learning and Foundation Models:
+      - Cnn: 02_deep_learning_and_foundation_models/cnn/README.md
+      - Diffusion And Dit: 02_deep_learning_and_foundation_models/diffusion_and_dit/README.md
+      - Multimodal Models: 02_deep_learning_and_foundation_models/multimodal_models/README.md
+      - Transformers And Attention: 02_deep_learning_and_foundation_models/transformers_and_attention/README.md
+      - World Models: 02_deep_learning_and_foundation_models/world_models/README.md
+  - 3D Computer Vision:
+      - 3D Reconstruction: 03_3d_computer_vision/3d_reconstruction/README.md
+      - Camera Geometry: 03_3d_computer_vision/camera_geometry/README.md
+      - Gaussian Splatting: 03_3d_computer_vision/gaussian_splatting/README.md
+      - Nerf: 03_3d_computer_vision/nerf/README.md
+      - Point Clouds: 03_3d_computer_vision/point_clouds/README.md
+      - Rgbd And Depth: 03_3d_computer_vision/rgbd_and_depth/README.md
+  - Robotics and State Estimation:
+      - Kinematics And Dynamics: 04_robotics_and_state_estimation/kinematics_and_dynamics/README.md
+      - Motion Planning And Control: 04_robotics_and_state_estimation/motion_planning_and_control/README.md
+      - Ros2: 04_robotics_and_state_estimation/ros2/README.md
+      - Sensor Fusion: 04_robotics_and_state_estimation/sensor_fusion/README.md
+      - Vio: 04_robotics_and_state_estimation/vio/README.md
+      - Visual Slam: 04_robotics_and_state_estimation/visual_slam/README.md
+  - Robot Learning and Embodied AI:
+      - Imitation Learning: 05_robot_learning_and_embodied_ai/imitation_learning/README.md
+      - Reinforcement Learning: 05_robot_learning_and_embodied_ai/reinforcement_learning/README.md
+      - Research Systems: 05_robot_learning_and_embodied_ai/research_systems/README.md
+      - Robot Policies: 05_robot_learning_and_embodied_ai/robot_policies/README.md
+      - Vision Language Action: 05_robot_learning_and_embodied_ai/vision_language_action/README.md
+  - Simulation and Benchmarks:
+      - Habitat: 06_simulation_and_benchmarks/habitat/README.md
+      - Isaac Sim And Lab: 06_simulation_and_benchmarks/isaac_sim_and_lab/README.md
+      - Maniskill: 06_simulation_and_benchmarks/maniskill/README.md
+      - Mujoco: 06_simulation_and_benchmarks/mujoco/README.md
+  - AI Engineering and Deployment:
+      - Onnx: 07_ai_engineering_and_deployment/onnx/README.md
+      - Opencv And Ocr: 07_ai_engineering_and_deployment/opencv_and_ocr/README.md
+      - Openvino: 07_ai_engineering_and_deployment/openvino/README.md
+      - Profiling And Quantization: 07_ai_engineering_and_deployment/profiling_and_quantization/README.md
+      - Tensorrt: 07_ai_engineering_and_deployment/tensorrt/README.md
+  - Scalable AI Systems:
+      - Attention Optimization: 08_scalable_ai_systems/attention_optimization/README.md
+      - Deepspeed: 08_scalable_ai_systems/deepspeed/README.md
+      - Fsdp: 08_scalable_ai_systems/fsdp/README.md
+      - Gpu Npu Opencl: 08_scalable_ai_systems/gpu_npu_opencl/README.md
+      - Megatron: 08_scalable_ai_systems/megatron/README.md
+      - Sglang: 08_scalable_ai_systems/sglang/README.md
+  - Practical Projects:
+      - 3D Perception Pipeline: 09_practical_projects/3d_perception_pipeline/README.md
+      - Agricultural Physical Ai: 09_practical_projects/agricultural_physical_ai/README.md
+      - Simulated Robot Learning: 09_practical_projects/simulated_robot_learning/README.md
+      - Visual Slam Robot: 09_practical_projects/visual_slam_robot/README.md
+  - Research and Paper Notes:
+      - Implementation Log Template: 10_research_and_paper_notes/implementation_log_template.md
+      - Paper Reading Template: 10_research_and_paper_notes/paper_reading_template.md
+  - Book Setup: BOOK_SETUP.md

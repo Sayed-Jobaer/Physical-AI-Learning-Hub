@@ -174,3 +174,23 @@ Unless otherwise stated, original repository content is released under the MIT L
 ## A note on scope
 
 This repository is an educational project, not an official course or an endorsement by any company, university, framework maintainer, or research group. Names such as RT-2, OpenVLA, Octo, Isaac, MuJoCo, and ROS are used to identify topics and projects for study.
+
+
+## Read the textbook online
+
+This repository can be published as a searchable, chapter-based textbook using MkDocs Material.
+
+- **Online textbook:** https://sayed-jobaer.github.io/Physical-AI-Learning-Hub/
+- **Downloadable PDF:** generated automatically during the first successful textbook deployment.
+
+The numbered learning folders remain the canonical source content. The textbook build stages their Markdown files into a temporary directory; it does not replace the original chapters.
+
+### Preview locally
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/prepare_book.py
+mkdocs serve
+```
+
+See [BOOK_SETUP.md](BOOK_SETUP.md) for GitHub Pages, PDF, and maintenance instructions.
