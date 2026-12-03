@@ -21,6 +21,7 @@ Prefer primary papers, official documentation, and original project pages. Links
 - [NVIDIA Isaac Sim](https://developer.nvidia.com/isaac/sim)
 - [NVIDIA Isaac Lab](https://developer.nvidia.com/isaac/lab)
 - [ManiSkill](https://maniskill.readthedocs.io/)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — English and Chinese reference index for robotics simulators, learning software and datasets (mixed levels).
 
 ## Deployment and systems
 - [ONNX](https://onnx.ai/)
